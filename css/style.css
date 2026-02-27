@@ -1,0 +1,260 @@
+/* ------------------- RESET ------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------- BASE ------------------- */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  background-color: #b9a8a8;
+  color: #160c0c;
+}
+
+/* ------------------- HEADER / NAVBAR ------------------- */
+header {
+  background-color: #8772e6ce; /* Couleur bleue principale */
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header .logo h1 {
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  color: darkblue;
+  background-color: white;
+}
+
+/* ------------------- MAIN CONTENT ------------------- */
+main {
+  padding: 2rem;
+  padding-top: 6rem; /* Laisse de l’espace sous le menu fixe */
+}
+
+/* ------------------- HERO SECTION ------------------- */
+.hero {
+  background-color: #0055cc;
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* ------------------- CTA BUTTON ------------------- */
+.cta-button {
+  background-color: white;
+  color: #0044cc;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+  margin-top: 1rem;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.cta-button:hover {
+  background-color: #003399;
+  color: white;
+}
+
+/* ------------------- INTRO / NEWS SECTIONS ------------------- */
+.intro,
+.news {
+  background-color: white;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.intro h2,
+.news h2 {
+  color: #0044cc;
+  margin-bottom: 1rem;
+}
+
+.news ul {
+  list-style: none;
+}
+
+.news ul li {
+  margin-bottom: 1rem;
+}
+
+.news ul li a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.news ul li a:hover {
+  color: #00aaff;
+}
+
+/* ------------------- FOOTER ------------------- */
+footer {
+  background-color: #0d5ee9;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+.icon{
+  color: red;
+  font-family: sans-serif;
+}
+/* ------------------- presentation ------------------- */
+.presentation {
+  background-color: #e6f0ff; /* Bleu très clair pour garder l'identité visuelle */
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-left: 5px solid #0044cc; /* Accent bleu sur le côté */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.presentation h2 {
+  color: #0044cc;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.presentation p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+/* Section "Services" */
+.programmes, .activites, .soutien {
+  background-color: #ffffff; /* Fond blanc */
+  padding: 2rem;
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Légère ombre */
+}
+
+.programmes h2, .activites h2, .soutien h2 {
+  color: #0044cc; /* Bleu pour les titres */
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.programmes p, .activites p, .soutien p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555; /* Gris foncé pour le texte */
+  margin-bottom: 1rem;
+}
+/* Section Galerie */
+.gallery {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+/* Contact Form */
+.contact-form {
+  background-color: white;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  display: block;
+  color: #0044cc;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn {
+  padding: 0.8rem;
+  background-color: #0044cc;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #0033aa;
+}
